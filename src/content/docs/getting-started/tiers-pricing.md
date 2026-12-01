@@ -3,24 +3,17 @@ title: Tiers & Pricing
 description: Information on tiers and pricing.
 ---
 
-Claim Mosaic offers three subscription tiers designed to meet the needs of public adjusting firms of all sizes. All plans include a 14-day free trial with no credit card required.
-
-## Simple Plan
-
-**$9/user/month - Perfect for small firms**
-
-- **User Limit**: Up to 3 users
-- **Core Features**:
-  - Unlimited Claims
-  - Basic Reporting
-  - Email Support
+Choose a plan, number of seats, and monthly or annual billing when you sign up. New accounts include a 14-day free trial with no credit card required.
 
 ## Professional Plan
 
-**$36/user/month - For growing firms**
+**$36/user/month or $360/user/year - For growing firms**
 
 - **User Limit**: Unlimited users
-- **Everything in Simple, plus**:
+- **Features**:
+  - Unlimited Claims
+  - [Team Chat](/messages/team-chat/)
+  - Firm Insights
   - Custom Fields
   - Advanced Reporting
   - Priority Support
@@ -28,37 +21,46 @@ Claim Mosaic offers three subscription tiers designed to meet the needs of publi
 
 ## Enterprise Plan
 
-**$66/user/month - AI-powered features**
+**$66/user/month or $660/user/year - AI-powered features**
 
 - **User Limit**: Unlimited users
 - **Everything in Professional, plus**:
-  - Mosaic AI
+  - MosaicAI, including [Claim Agent](/claims/claim-detail/claim-agent/) and the [MosaicAI Brief](/dashboard/mosaicai-brief/)
   - E-Signatures
   - Dedicated Account Manager
 
-### Claim Agent
+## Simple Plan
 
-[Claim Agent](/claims/claim-detail/claim-agent/) brings MosaicAI into an individual claim to help with summaries, document review, update drafts, and next steps. Access depends on account enablement and permissions; contact support to confirm availability for your team.
+**$9/user/month**
+
+:::note
+The Simple plan is no longer available to new signups. Existing Simple customers can keep their plan.
+:::
+
+- **User Limit**: Up to 3 users
+- **Core Features**: Unlimited claims, basic reporting, and email support
 
 ## Plan Comparison
 
-| Feature | Simple | Professional | Enterprise |
+| Feature | Simple (existing customers) | Professional | Enterprise |
 |---------|--------|--------------|------------|
 | Users | Up to 3 | Unlimited | Unlimited |
 | Claims | Unlimited | Unlimited | Unlimited |
 | Reporting | Basic | Advanced | Advanced |
 | Custom Fields | ❌ | ✅ | ✅ |
 | Custom Document Templates | ❌ | ✅ | ✅ |
-| Mosaic AI | ❌ | ❌ | ✅ |
+| Team Chat | ❌ | ✅ | ✅ |
+| Firm Insights | ❌ | ✅ | ✅ |
+| MosaicAI | ❌ | ❌ | ✅ |
 | E-Signatures | ❌ | ❌ | ✅ |
 | Support | Email | Priority | Dedicated Account Manager |
 
 ## Getting Started
 
 ### Free Trial
-- **14-day free trial** for all plans
+- **14-day free trial** for Professional and Enterprise
 - No credit card required
-- Full access to all features
+- Full access to features in your selected plan
 - Cancel anytime during trial
 
 ### Plan Changes

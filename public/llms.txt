@@ -1,54 +1,56 @@
-# https://docs.claimmosaic.com llms.txt
+# Claim Mosaic Documentation
 
-- [Claim Mosaic Documentation](https://docs.claimmosaic.com/): Comprehensive guide for public adjusters using Claim Mosaic.
-- [ClaimMosaic Sitemap](https://docs.claimmosaic.com/sitemap-index.xml): Comprehensive sitemap for ClaimMosaic documentation and resources.
-- [Claims Files Management](https://docs.claimmosaic.com/claims/claim-detail/files-tab/): Central hub for managing claim-related documents and files.
-- [Insurance Policy Management](https://docs.claimmosaic.com/claims/claim-detail/insurance-tab/): Manage insurance policy details and company information effectively.
-- [Claim Detail View](https://docs.claimmosaic.com/claims/claim-detail/): Detailed overview and management of individual insurance claims.
-- [Claim Overview Details](https://docs.claimmosaic.com/claims/claim-detail/overview-tab/): Essential overview of claims with detailed information and tools.
-- [Claims Contacts Overview](https://docs.claimmosaic.com/claims/claim-detail/contacts-tab/): Centralized contacts for claims management and communication.
-- [Claim Accounting Overview](https://docs.claimmosaic.com/claims/claim-detail/accounting-tab/): Detailed overview of claim finances with invoice generation features.
-- [Claims and Management Overview](https://docs.claimmosaic.com/sitemap-0.xml): Comprehensive guide covering claims, companies, contacts, dashboards, and settings.
-- [Claim Activity Overview](https://docs.claimmosaic.com/claims/claim-detail/activity-tab/): Track every action related to claims in one tab.
-- [Claim Tasks Overview](https://docs.claimmosaic.com/claims/claim-detail/tasks-tab/): Manage claim-related tasks efficiently for organized workflow.
-- [Claims Overview](https://docs.claimmosaic.com/claims/claims-list/): Comprehensive claims management with search and filter options.
-- [Claims Management Overview](https://docs.claimmosaic.com/claims/overview/): Central hub for managing and tracking claims efficiently.
-- [Company Directory](https://docs.claimmosaic.com/companies/): Comprehensive directory of companies and services offered.
-- [Managing Companies Overview](https://docs.claimmosaic.com/companies/managing-companies/): Manage company records with detailed views and filtering options.
-- [Companies Directory Overview](https://docs.claimmosaic.com/companies/overview/): Centralized directory for managing organizations in claims process.
-- [Claim Mosaic Contacts](https://docs.claimmosaic.com/contacts/): Find contact information for Claim Mosaic support and inquiries.
-- [Contact Management System](https://docs.claimmosaic.com/contacts/managing-contacts/): Manage and categorize your network of contacts efficiently.
-- [Contacts Overview](https://docs.claimmosaic.com/contacts/overview/): Central directory for managing all customer interactions seamlessly.
-- [User Activities Feed](https://docs.claimmosaic.com/dashboard/activities/): Chronological log of user activities and updates found here.
-- [Admin Dashboard Overview](https://docs.claimmosaic.com/dashboard/admin-dashboard/): Centralized user activity monitoring and reporting dashboard.
-- [Quick Add Feature](https://docs.claimmosaic.com/dashboard/quick-add/): Easily create new records without page navigation.
-- [User Dashboard](https://docs.claimmosaic.com/dashboard/user-dashboard/): Overview of tasks, claims, and leads for users.
-- [Claim Mosaic Setup](https://docs.claimmosaic.com/getting-started/account-setup/): Essential steps for setting up your Claim Mosaic account.
-- [Account Setup FAQ](https://docs.claimmosaic.com/getting-started/faq/): Find answers to account setup and management questions.
-- [Tiers and Pricing](https://docs.claimmosaic.com/getting-started/tiers-pricing/): Explore Claim Mosaic's subscription tiers and pricing options.
-- [Example Guide](https://docs.claimmosaic.com/guides/example/): Step-by-step guide for accomplishing specific tasks effectively.
-- [Lead to Claim Process](https://docs.claimmosaic.com/leads/converting-to-claim/): Convert leads into claims easily with automated options.
-- [Lead Detail Overview](https://docs.claimmosaic.com/leads/lead-detail-page/): Comprehensive overview of a single lead and related tasks.
-- [Lead Management Tools](https://docs.claimmosaic.com/leads/managing-leads/): Manage your leads efficiently with search, filters, and actions.
-- [Leads Management Overview](https://docs.claimmosaic.com/leads/overview/): Manage potential clients and claims efficiently in one place.
-- [Calendar Task Management](https://docs.claimmosaic.com/mosaic-view/calendar/): Manage tasks and due dates with a monthly calendar view.
-- [Claim Management Board](https://docs.claimmosaic.com/mosaic-view/claim-board/): Visual interface for managing claims with drag-and-drop functionality.
-- [Lead Board](https://docs.claimmosaic.com/mosaic-view/lead-board/): Manage leads visually using a Kanban-style interface.
-- [Claims Map View](https://docs.claimmosaic.com/mosaic-view/map-view/): Interactive map view for claims management and field inspections.
-- [Task Board Overview](https://docs.claimmosaic.com/mosaic-view/task-board/): Visualize and prioritize tasks by due date effectively.
-- [Example Reference](https://docs.claimmosaic.com/reference/example/): Comprehensive outline of reference documentation and usage.
-- [ClaimMosaic Reports](https://docs.claimmosaic.com/reports/): Access various report types for ClaimMosaic insights.
-- [Report Creation Guide](https://docs.claimmosaic.com/reports/creating-reports/): Easily create and customize reports with detailed steps.
-- [Reports Overview](https://docs.claimmosaic.com/reports/overview/): Generate customized reports using stored data efficiently.
-- [User Access Management](https://docs.claimmosaic.com/settings/access-rights/): Manage user roles and permissions for system access.
-- [Claim Automation Settings](https://docs.claimmosaic.com/settings/automation/): Automate claim processes and set intelligent defaults effectively.
-- [Billing Management](https://docs.claimmosaic.com/settings/billing/): Manage subscription, user licenses, and eSignature usage effectively.
-- [Document Templates](https://docs.claimmosaic.com/settings/document-templates/): Manage and create document templates for claim documentation.
-- [External Portal Overview](https://docs.claimmosaic.com/settings/external-portals/): Manage external stakeholders' access to claim details securely.
-- [Manage Data Fields](https://docs.claimmosaic.com/settings/fields/): Customizable fields for managing claims, leads, and contacts efficiently.
-- [General Settings](https://docs.claimmosaic.com/settings/general/): Manage company identity, logo, and essential information settings.
-- [Invoice Configuration](https://docs.claimmosaic.com/settings/invoicing/): Configure default invoice settings for consistent billing practices.
-- [User Management](https://docs.claimmosaic.com/settings/users/): Manage and configure user accounts effectively within the system.
-- [Task Management Guide](https://docs.claimmosaic.com/tasks/): Comprehensive guide on managing tasks within Claim Mosaic.
-- [Task Management Overview](https://docs.claimmosaic.com/tasks/managing-tasks/): Efficiently manage and track tasks for your team.
-- [Tasks Overview Dashboard](https://docs.claimmosaic.com/tasks/overview/): Centralized tasks dashboard for claims and leads management.
+> User guides for Claim Mosaic, claims management software for public adjusters.
+
+- [Full documentation text](https://docs.claimmosaic.com/llms-full.txt)
+
+- [Claim Mosaic Documentation](https://docs.claimmosaic.com/): Guides for Public Adjusters using Claim Mosaic—set up your account, manage claims and leads, track tasks, run reports, and configure settings to streamline your practice.
+- [Account Setup](https://docs.claimmosaic.com/getting-started/account-setup/): A guide to setting up your account.
+- [FAQ](https://docs.claimmosaic.com/getting-started/faq/): Frequently asked questions.
+- [Notifications](https://docs.claimmosaic.com/getting-started/notifications/): Read work updates and choose how to receive mention alerts.
+- [Tiers & Pricing](https://docs.claimmosaic.com/getting-started/tiers-pricing/): Information on tiers and pricing.
+- [Dashboard](https://docs.claimmosaic.com/dashboard/user-dashboard/): Review your work and arrange the widgets you use most.
+- [MosaicAI Brief](https://docs.claimmosaic.com/dashboard/mosaicai-brief/): See what needs your attention with the Daily Brief and Weekly Review.
+- [Activities Feed](https://docs.claimmosaic.com/dashboard/activities/): Track recent activities related to your records directly from the Dashboard to stay updated on all relevant actions.
+- [User Activity](https://docs.claimmosaic.com/dashboard/admin-dashboard/): Review and export a log of user activity.
+- [Quick Add Menu](https://docs.claimmosaic.com/dashboard/quick-add/): Create records from the Dashboard, or add work to a claim or lead.
+- [Claim Board](https://docs.claimmosaic.com/mosaic-view/claim-board/): Manage your claims using a visual, Kanban-style board to track and update statuses.
+- [Lead Board](https://docs.claimmosaic.com/mosaic-view/lead-board/): Organize and track your leads through their lifecycle with an interactive Kanban board.
+- [Map View](https://docs.claimmosaic.com/mosaic-view/map-view/): View claim and lead locations and filter the map by status, staff, carrier, loss date, and distance.
+- [Calendar](https://docs.claimmosaic.com/mosaic-view/calendar/): Track task due dates and goal milestones using Month and Agenda views.
+- [Weather Analysis](https://docs.claimmosaic.com/mosaic-view/weather-analysis/): Analyze historical hail, wind, and tornado activity for a property, export a weather verification PDF, and create a lead from a selected event.
+- [Claims Overview](https://docs.claimmosaic.com/claims/overview/): An introduction to the core claims management features, the central hub for tracking and managing all claim-related activities.
+- [Claims List](https://docs.claimmosaic.com/claims/claims-list/): Learn how to effectively search, filter, and perform quick actions on the main claims list page to streamline your workflow.
+- [Claim Detail](https://docs.claimmosaic.com/claims/claim-detail/): A detailed look at a single claim record, including all associated information and actions across various tabs.
+- [Overview Tab](https://docs.claimmosaic.com/claims/claim-detail/overview-tab/): Manage the core loss, policyholder, and company details for a claim on the Overview tab.
+- [Insurance Tab](https://docs.claimmosaic.com/claims/claim-detail/insurance-tab/): View and manage all policy details, coverages, and insurance company information related to the claim.
+- [Contacts Tab](https://docs.claimmosaic.com/claims/claim-detail/contacts-tab/): Manage all contacts associated with a claim, including policyholders, staff, carriers, and other third parties.
+- [Accounting Tab](https://docs.claimmosaic.com/claims/claim-detail/accounting-tab/): Track all financial aspects of a claim, including settlements, payments, expenses, and commissions.
+- [Activity Tab](https://docs.claimmosaic.com/claims/claim-detail/activity-tab/): Log and view a complete chronological history of a claim, including notes, emails, phone calls, and tasks.
+- [Tasks Tab](https://docs.claimmosaic.com/claims/claim-detail/tasks-tab/): Plan and follow the goals and tasks connected to a claim.
+- [Files Tab](https://docs.claimmosaic.com/claims/claim-detail/files-tab/): Use the Files tab as a central document repository to upload, organize, and generate all files related to a claim.
+- [Claim Agent](https://docs.claimmosaic.com/claims/claim-detail/claim-agent/): Use MosaicAI to review a claim, draft updates, and plan next steps.
+- [Leads Overview](https://docs.claimmosaic.com/leads/overview/): An introduction to the Leads Management system, designed to help you track potential clients from initial contact to conversion into a claim.
+- [Managing Leads](https://docs.claimmosaic.com/leads/managing-leads/): Learn how to use the search, filter, and quick action features on the Leads list page to manage your prospects effectively.
+- [Lead Detail Page](https://docs.claimmosaic.com/leads/lead-detail-page/): A comprehensive guide to the Lead Detail page, where you can manage all information, activities, and files for a single prospect.
+- [Converting a Lead to a Claim](https://docs.claimmosaic.com/leads/converting-to-claim/): Learn the process of converting a qualified lead into an active claim, including manual and AI-powered data entry options.
+- [Contacts Overview](https://docs.claimmosaic.com/contacts/overview/): An introduction to the Contacts section, your centralized CRM for managing every individual involved in your claims and leads.
+- [Managing Contacts](https://docs.claimmosaic.com/contacts/managing-contacts/): A detailed guide on how to add, edit, filter, and view contacts, as well as how to track their associated claims, files, and notes.
+- [Companies Overview](https://docs.claimmosaic.com/companies/overview/): Learn how the Companies section acts as a centralized directory for all third-party entities you work with, such as insurance carriers and mortgage companies.
+- [Managing Companies](https://docs.claimmosaic.com/companies/managing-companies/): A guide to adding, viewing, and managing company records, including associated contacts and claims.
+- [Tasks Overview](https://docs.claimmosaic.com/tasks/overview/): See goals and tasks from your claims and leads in one workspace.
+- [Managing Tasks](https://docs.claimmosaic.com/tasks/managing-tasks/): Create goals and tasks, track progress, and work with your team.
+- [Team Chat](https://docs.claimmosaic.com/messages/team-chat/): Message your teammates one-on-one or in groups.
+- [Reports Overview](https://docs.claimmosaic.com/reports/overview/): An introduction to the Reporting feature, which leverages saved filters to generate custom, exportable reports for claims, leads, and contacts.
+- [Creating and Customizing Reports](https://docs.claimmosaic.com/reports/creating-reports/): A step-by-step guide to building, customizing, and exporting reports to analyze your claims, leads, and other business data.
+- [General Settings](https://docs.claimmosaic.com/settings/general/): Configure your company's core information, including logo and contact details.
+- [Billing & Payment](https://docs.claimmosaic.com/settings/billing/): Manage your subscription plan, user licenses, and eSignature usage. This section is only visible to users with the Owner role.
+- [Import Data](https://docs.claimmosaic.com/settings/data-import/): Import claims, contacts, and companies from another system.
+- [Document Templates](https://docs.claimmosaic.com/settings/document-templates/): Create, manage, and preview custom document templates to automate document generation for claims.
+- [Manage Fields](https://docs.claimmosaic.com/settings/fields/): Customize the data fields available in your records. Add new fields, reorder existing ones, and set field properties.
+- [Automation](https://docs.claimmosaic.com/settings/automation/): Streamline your workflow by creating automations that trigger when a claim is created, and set system-wide defaults.
+- [Invoice Configuration](https://docs.claimmosaic.com/settings/invoicing/): Set default labels and terms that will appear on all generated invoices to ensure consistency and professionalism.
+- [External Portal](https://docs.claimmosaic.com/settings/external-portals/): Manage the view-only External Portal, allowing you to securely share specific claim information with clients and third parties.
+- [Form Portal](https://docs.claimmosaic.com/settings/form-portal/): Collect new leads through a public link or a form on your website.
+- [User Management](https://docs.claimmosaic.com/settings/users/): Manage all user accounts in your organization. Assign access roles, view assigned work, and disable users.
+- [Roles](https://docs.claimmosaic.com/settings/access-rights/): Define what users can see and do within the application by configuring default and custom access roles.

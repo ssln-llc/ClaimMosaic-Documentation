@@ -40,14 +40,6 @@ This section is for internal administrative information:
 - **Contract Date:** The date the service agreement was signed.
 - **Reason:** The reason for the claim (e.g., New Claim, Re-Open/Denial).
 
-### Generate Report
+### Claim Report
 
-At the bottom of the page, the **Generate Report** button opens the **Report Builder**. This powerful tool allows you to create a custom PDF report for the claim. You can select which sections of the claim record to include, such as:
-- Loss Details
-- Policyholder Information
-- Insurance Policy Details
-- Accounting Summary
-- All Activities and Tasks
-- Attached Files
-
-This flexibility enables you to tailor reports for different audiences, like attorneys, clients, or internal reviews.
+Open **Generate** in the claim header and select **Claim Report** to build a PDF. Choose the sections to include, such as loss details, policy information, accounting, activities, and tasks.

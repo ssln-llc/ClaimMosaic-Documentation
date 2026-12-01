@@ -9,9 +9,7 @@ The Claim Board provides a visual, Kanban-style interface for managing your clai
 
 ## Open the board
 
-Select **Claims** from the sidebar, then choose **Board** next to **Filters**. Search and applied filters carry over from List to Board and back. The columns show matching records, so a filtered board may contain fewer cards than your full pipeline.
-
-Existing bookmarks for the old board open this same Board view. Mosaic View no longer appears in the application sidebar.
+Select **Claims** from the sidebar, then choose **Board** next to **Filters**. Search and applied filters carry over from List to Board and back.
 
 ## Navigating the Claim Board
 

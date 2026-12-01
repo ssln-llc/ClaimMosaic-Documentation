@@ -7,13 +7,11 @@ sidebar:
 
 The Map shows accessible claims or leads as pins on an interactive map. This is especially useful for planning routes, understanding claim clusters, and managing field inspections.
 
-The Map View is fully interactive, allowing you to zoom, pan, and filter to find the information you need.
-
 ## Open the map
 
-From **Dashboard → Overview**, select **Edit layout → Add widget → Map**, then **Save layout**. Choose **Claims** or **Leads** beside the Map title. Record access follows your permissions; the dashboard's My work/Firm work switch does not change the map's scope.
+From **Dashboard → Overview**, select **Edit layout → Add widget → Map**, then **Save layout**. Choose **Claims** or **Leads** beside the Map title.
 
-Select **Expand** to use the full-page map and **Dashboard** to return. Existing Map View bookmarks continue to work.
+Select **Expand** to use the full-page map and **Dashboard** to return.
 
 ### More filters
 
@@ -26,7 +24,7 @@ Open **More filters** to narrow locations by:
 - **Loss date from** and **Loss date through**.
 - **Near address or ZIP code** and **Radius in miles**. Select **Locate address** to find the center, then enter a radius from 1 to 500 miles. Leave the radius blank for any distance.
 
-Select **Apply filters** to apply these criteria. **Reset all** clears the criteria and selects all statuses again. Status checkboxes also let you control the visible statuses directly. Map expansion carries the selected record type and filters into the full-page view.
+Select **Apply filters** to apply these criteria. **Reset all** clears the criteria and selects all statuses again. Status checkboxes also let you control the visible statuses directly.
 
 ### Filtering by Status
 

@@ -1,15 +1,11 @@
 ---
 title: "Activities Feed"
-description: "Track recent activities related to your records directly from the User Dashboard to stay updated on all relevant actions."
+description: "Track recent activities related to your records directly from the Dashboard to stay updated on all relevant actions."
 sidebar:
-  order: 5
+  order: 3
 ---
 
-The **Activities** feed, located at the bottom of the User Dashboard, provides a chronological log of recent actions taken on records you have access to. It helps you stay informed about updates, communications, and task completions without needing to check each record individually.
-
-## Widget placement
-
-Use **Edit layout** to move the Activities widget or add it back through **Add widget**. In Thumbnails mode, its card summarizes the latest available activity; click the card to open the full feed.
+The **Activities** widget on the Dashboard provides a chronological log of recent actions taken on records you have access to. It helps you stay informed about updates, communications, and task completions without needing to check each record individually.
 
 ## Viewing and Filtering Activities
 
@@ -37,6 +33,4 @@ The available type filters include:
 
 ### Personalized View
 
-The Activities feed is personalized for each user.
-- **Standard Users** will see activities related only to records they are assigned to or have permission to view.
-- **Admins and Owners** will see a system-wide feed of all activities, reflecting their broader access rights.
+You only see activity for records you can access. If shown, use **My work** or **Firm work** to change which records are included.

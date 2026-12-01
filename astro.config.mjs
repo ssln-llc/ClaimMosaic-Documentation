@@ -70,17 +70,19 @@ export default defineConfig({
           },
           {
               label: 'Dashboard',
-              items: [{ autogenerate: { directory: 'dashboard' } }],
-          },
-          {
-              label: 'Mosaic View',
-              items: [{ autogenerate: { directory: 'mosaic-view' } }],
+              items: [
+                { autogenerate: { directory: 'dashboard' } },
+                { label: 'Map', link: '/mosaic-view/map-view/' },
+                { label: 'Calendar', link: '/mosaic-view/calendar/' },
+                { label: 'Weather Analysis', link: '/mosaic-view/weather-analysis/' },
+              ],
           },
           {
               label: 'Claims',
               items: [
                 { label: 'Claims Overview', link: '/claims/overview' },
                 { label: 'Claims List', link: '/claims/claims-list' },
+                { label: 'Claim Board', link: '/mosaic-view/claim-board/' },
                 {
                     label: 'Claim Detail',
                     items: [{ autogenerate: { directory: 'claims/claim-detail' } }]
@@ -89,7 +91,10 @@ export default defineConfig({
           },
           {
               label: 'Leads',
-              items: [{ autogenerate: { directory: 'leads' } }],
+              items: [
+                { autogenerate: { directory: 'leads' } },
+                { label: 'Lead Board', link: '/mosaic-view/lead-board/' },
+              ],
           },
           {
               label: 'Contacts',
@@ -100,8 +105,12 @@ export default defineConfig({
               items: [{ autogenerate: { directory: 'companies' } }],
           },
           {
-              label: 'Tasks',
+              label: 'Goals & Tasks',
               items: [{ autogenerate: { directory: 'tasks' } }],
+          },
+          {
+              label: 'Messages',
+              items: [{ autogenerate: { directory: 'messages' } }],
           },
           {
               label: 'Reports',
