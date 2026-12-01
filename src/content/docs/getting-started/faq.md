@@ -15,7 +15,7 @@ Yes. Owners can import claims, contacts, and companies with [Import Data](/setti
 
 ### How do I add a team member?
 
-Check for an available license in [Settings → Billing](/settings/billing/), then invite them from [Settings → Users](/settings/users/).
+Invite them from [Settings → Users](/settings/users/). If you need another license, an Owner can add one in [Settings → Billing](/settings/billing/).
 
 ### What's the difference between an Owner and an Admin?
 

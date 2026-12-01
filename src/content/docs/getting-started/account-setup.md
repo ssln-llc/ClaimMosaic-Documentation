@@ -18,8 +18,8 @@ To switch between **System**, **Light**, and **Dark**, use **Appearance** in the
 
 ## 2. Add Team Members
 
-1. Check your available licenses in [Settings → Billing](/settings/billing/). Owners can add more.
-2. Go to [Settings → Users](/settings/users/) to invite team members and assign roles.
+1. Go to [Settings → Users](/settings/users/) to invite team members and assign roles.
+2. If you need more licenses, an Owner can add them in [Settings → Billing](/settings/billing/).
 
 ## 3. Set Up Your Workspace
 

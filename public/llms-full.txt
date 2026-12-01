@@ -19,8 +19,8 @@ To switch between **System**, **Light**, and **Dark**, use **Appearance** in the
 
 ### 2. Add Team Members
 
-1. Check your available licenses in [Settings → Billing](https://docs.claimmosaic.com/settings/billing/). Owners can add more.
-2. Go to [Settings → Users](https://docs.claimmosaic.com/settings/users/) to invite team members and assign roles.
+1. Go to [Settings → Users](https://docs.claimmosaic.com/settings/users/) to invite team members and assign roles.
+2. If you need more licenses, an Owner can add them in [Settings → Billing](https://docs.claimmosaic.com/settings/billing/).
 
 ### 3. Set Up Your Workspace
 
@@ -45,7 +45,7 @@ Yes. Owners can import claims, contacts, and companies with [Import Data](https:
 
 #### How do I add a team member?
 
-Check for an available license in [Settings → Billing](https://docs.claimmosaic.com/settings/billing/), then invite them from [Settings → Users](https://docs.claimmosaic.com/settings/users/).
+Invite them from [Settings → Users](https://docs.claimmosaic.com/settings/users/). If you need another license, an Owner can add one in [Settings → Billing](https://docs.claimmosaic.com/settings/billing/).
 
 #### What's the difference between an Owner and an Admin?
 
@@ -631,19 +631,19 @@ The list view also provides several shortcuts to perform common actions without 
 
 Source: https://docs.claimmosaic.com/claims/claim-detail/
 
-The **Claim Detail View** provides a comprehensive, in-depth look at a single claim record. You can access this view by clicking on any claim from the main [Claims List](../claims-list).
+The **Claim Detail View** provides a comprehensive, in-depth look at a single claim record. You can access this view by clicking on any claim from the main [Claims List](https://docs.claimmosaic.com/claims/claims-list/).
 
 This view is organized into a series of tabs, each dedicated to a specific aspect of the claim's lifecycle. This tabbed structure allows you to easily navigate and manage all related information in one place.
 
 The available tabs are:
-- **[Claim Agent](./claim-agent):** Ask MosaicAI to summarize the claim, review documents, draft updates, and help plan next steps (Enterprise). Open it using the robot icon before Overview.
-- **[Overview](./overview-tab):** Core details about the loss, policyholder, and company fees.
-- **[Insurance](./insurance-tab):** All policy-related information and coverages.
-- **[Contacts](./contacts-tab):** Management of all associated contacts.
-- **[Accounting](./accounting-tab):** Financial tracking, including settlements, payments, and expenses.
-- **[Activity](./activity-tab):** A complete log of all notes, emails, and phone calls.
-- **[Tasks](./tasks-tab):** A list of all tasks associated with the claim.
-- **[Files](./files-tab):** A repository for all claim-related documents.
+- **[Claim Agent](https://docs.claimmosaic.com/claims/claim-detail/claim-agent/):** Ask MosaicAI to summarize the claim, review documents, draft updates, and help plan next steps (Enterprise). Open it using the robot icon before Overview.
+- **[Overview](https://docs.claimmosaic.com/claims/claim-detail/overview-tab/):** Core details about the loss, policyholder, and company fees.
+- **[Insurance](https://docs.claimmosaic.com/claims/claim-detail/insurance-tab/):** All policy-related information and coverages.
+- **[Contacts](https://docs.claimmosaic.com/claims/claim-detail/contacts-tab/):** Management of all associated contacts.
+- **[Accounting](https://docs.claimmosaic.com/claims/claim-detail/accounting-tab/):** Financial tracking, including settlements, payments, and expenses.
+- **[Activity](https://docs.claimmosaic.com/claims/claim-detail/activity-tab/):** A complete log of all notes, emails, and phone calls.
+- **[Tasks](https://docs.claimmosaic.com/claims/claim-detail/tasks-tab/):** A list of all tasks associated with the claim.
+- **[Files](https://docs.claimmosaic.com/claims/claim-detail/files-tab/):** A repository for all claim-related documents.
 
 This section will guide you through each tab, explaining the features and functionalities available to help you manage your claims effectively.
 
@@ -1660,7 +1660,7 @@ The main view displays a list of all users in your organization. From here, you 
 - **Edit User Details:** Click on a user's name to navigate to their contact record, where you can update their name, phone number, and other personal details.
 
 **Adding New Users**
-To add a user, first confirm that an internal-user license is available in [**Billing**](../billing/). On the Users page, click **Create**, enter the user's first name, last name, email, and role, then submit the invitation. Enterprise accounts can choose between an internal user in the organization and an external user in another organization. External-user creation is limited to Owners.
+To add a user, first confirm that an internal-user license is available in [**Billing**](https://docs.claimmosaic.com/settings/billing/). On the Users page, click **Create**, enter the user's first name, last name, email, and role, then submit the invitation. Enterprise accounts can choose between an internal user in the organization and an external user in another organization. External-user creation is limited to Owners.
 
 ## Roles
 
