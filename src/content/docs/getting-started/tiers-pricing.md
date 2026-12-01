@@ -29,6 +29,17 @@ Choose a plan, number of seats, and monthly or annual billing when you sign up. 
   - E-Signatures
   - Dedicated Account Manager
 
+## Simple Plan
+
+**$9/user/month**
+
+:::note
+The Simple plan is no longer available to new signups. Existing Simple customers can keep their plan.
+:::
+
+- **User Limit**: Up to 3 users
+- **Core Features**: Unlimited claims, basic reporting, and email support
+
 ## Plan Comparison
 
 | Feature | Professional | Enterprise |

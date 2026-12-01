@@ -13,7 +13,7 @@ For security and administrative control, only users with the **Owner** access ro
 
 ### Change Your Plan
 
-This area displays the available subscription tiers: **Professional** and **Enterprise**.
+This area displays the available subscription tiers: **Simple** (existing customers only), **Professional**, and **Enterprise**.
 
 - **Upgrade Plan:** You can upgrade to a higher tier at any time to access more advanced features.
 - **Adjust User Licenses:** Increase or decrease the number of user licenses on your plan to match your team's size. The cost per user is displayed for each tier.
