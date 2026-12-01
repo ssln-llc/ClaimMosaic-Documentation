@@ -5,10 +5,10 @@ sidebar:
   order: 3
 ---
 
-Use **Settings → Import Data** to bring in claims, contacts, and companies from spreadsheets. An AI assistant suggests how your columns match Claim Mosaic fields. Nothing is saved until you select **Import**.
+Use **Settings → Import Data** to move claims, contacts, and companies from another CRM or spreadsheet. An AI assistant suggests how your columns match Claim Mosaic fields. Nothing is saved until you select **Import**.
 
-:::note[Permissions]
-Importing data requires billing permission, which Owners have by default.
+:::note[Feature Availability]
+Import Data is available on all plans. It requires billing permission, which Owners have by default.
 :::
 
 ## Import Your Files
