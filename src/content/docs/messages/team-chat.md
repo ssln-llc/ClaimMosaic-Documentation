@@ -22,9 +22,10 @@ The person who creates a group manages its name and members. New members only se
 
 ## Send Messages
 
-- Type **@** to mention a teammate, or **#** to link a claim, lead, or task.
+- Type **@** to mention a teammate, or **#** to link a claim, lead, or task. On the web, point at a # link to see current details, such as its status, team or assignee, and due date.
 - Attach up to 10 files per message. You can also paste or drop in images.
 - Use a message's actions to react or reply. You can edit or delete your own messages.
+- **Read by** under your latest message shows who has seen it, in direct and group conversations.
 - Select the bell in a conversation to mute or unmute it.
 
 Search finds conversations by person or group name, not by message text.

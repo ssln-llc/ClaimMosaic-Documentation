@@ -19,7 +19,7 @@ You can add several types of activities using the input box at the top of the fe
 - **Email:** Log communications sent or received via email.
 - **Phone Call:** Document conversations with clients, adjusters, or other parties.
 
-You can paste formatted text into a note. Supported formatting, including headings, lists, bold or italic text, links, quotes, and simple tables, stays with the note when saved and reopened. Type **@** and select a teammate to mention them, or type **#** to link a claim, lead, or task.
+You can paste formatted text into a note. Supported formatting, including headings, lists, bold or italic text, links, quotes, and simple tables, stays with the note when saved and reopened. Type **@** and select a teammate to mention them, or type **#** to link a claim, lead, or task. Point at a # link to see its current details.
 
 For any activity, you can also:
 - **Attach a file:** Link a document or image directly to the note.
