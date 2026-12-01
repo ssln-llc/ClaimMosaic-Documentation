@@ -50,4 +50,4 @@ To finish a task, open its status menu and select **Completed**. You can return 
 
 ### Working Together
 
-Use **Discussion** to share updates and reply to teammates. Type **@** and select a task participant to mention them, or **#** to link a claim, lead, or task. In **People**, select available staff, then use **Add as…** to add collaborators or watchers. For work linked to a claim or lead, choose from the staff assigned to that record.
+Use **Discussion** to share updates and reply to teammates. Type **@** and select a task participant to mention them, or **#** to link a claim, lead, or task. Point at a # link to see its current details. In **People**, select available staff, then use **Add as…** to add collaborators or watchers. For work linked to a claim or lead, choose from the staff assigned to that record.

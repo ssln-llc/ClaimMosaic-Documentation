@@ -857,7 +857,7 @@ You can add several types of activities using the input box at the top of the fe
 - **Email:** Log communications sent or received via email.
 - **Phone Call:** Document conversations with clients, adjusters, or other parties.
 
-You can paste formatted text into a note. Supported formatting, including headings, lists, bold or italic text, links, quotes, and simple tables, stays with the note when saved and reopened. Type **@** and select a teammate to mention them, or type **#** to link a claim, lead, or task.
+You can paste formatted text into a note. Supported formatting, including headings, lists, bold or italic text, links, quotes, and simple tables, stays with the note when saved and reopened. Type **@** and select a teammate to mention them, or type **#** to link a claim, lead, or task. Point at a # link to see its current details.
 
 For any activity, you can also:
 - **Attach a file:** Link a document or image directly to the note.
@@ -1312,7 +1312,7 @@ To finish a task, open its status menu and select **Completed**. You can return 
 
 #### Working Together
 
-Use **Discussion** to share updates and reply to teammates. Type **@** and select a task participant to mention them, or **#** to link a claim, lead, or task. In **People**, select available staff, then use **Add as…** to add collaborators or watchers. For work linked to a claim or lead, choose from the staff assigned to that record.
+Use **Discussion** to share updates and reply to teammates. Type **@** and select a task participant to mention them, or **#** to link a claim, lead, or task. Point at a # link to see its current details. In **People**, select available staff, then use **Add as…** to add collaborators or watchers. For work linked to a claim or lead, choose from the staff assigned to that record.
 
 ## Team Chat
 
@@ -1334,9 +1334,10 @@ The person who creates a group manages its name and members. New members only se
 
 ### Send Messages
 
-- Type **@** to mention a teammate, or **#** to link a claim, lead, or task.
+- Type **@** to mention a teammate, or **#** to link a claim, lead, or task. On the web, point at a # link to see current details, such as its status, team or assignee, and due date.
 - Attach up to 10 files per message. You can also paste or drop in images.
 - Use a message's actions to react or reply. You can edit or delete your own messages.
+- **Read by** under your latest message shows who has seen it, in direct and group conversations.
 - Select the bell in a conversation to mute or unmute it.
 
 Search finds conversations by person or group name, not by message text.
