@@ -3,24 +3,15 @@ title: Tiers & Pricing
 description: Information on tiers and pricing.
 ---
 
-Claim Mosaic offers three subscription tiers designed to meet the needs of public adjusting firms of all sizes. All plans include a 14-day free trial with no credit card required.
-
-## Simple Plan
-
-**$9/user/month - Perfect for small firms**
-
-- **User Limit**: Up to 3 users
-- **Core Features**:
-  - Unlimited Claims
-  - Basic Reporting
-  - Email Support
+Claim Mosaic offers two subscription tiers designed to meet the needs of public adjusting firms of all sizes. All plans include a 14-day free trial with no credit card required.
 
 ## Professional Plan
 
-**$36/user/month - For growing firms**
+**$36/user/month, or $360/user/year - For growing firms**
 
 - **User Limit**: Unlimited users
-- **Everything in Simple, plus**:
+- **Core Features**:
+  - Unlimited Claims
   - Custom Fields
   - Advanced Reporting
   - Priority Support
@@ -28,7 +19,7 @@ Claim Mosaic offers three subscription tiers designed to meet the needs of publi
 
 ## Enterprise Plan
 
-**$66/user/month - AI-powered features**
+**$66/user/month, or $660/user/year - AI-powered features**
 
 - **User Limit**: Unlimited users
 - **Everything in Professional, plus**:
@@ -42,16 +33,16 @@ Claim Mosaic offers three subscription tiers designed to meet the needs of publi
 
 ## Plan Comparison
 
-| Feature | Simple | Professional | Enterprise |
-|---------|--------|--------------|------------|
-| Users | Up to 3 | Unlimited | Unlimited |
-| Claims | Unlimited | Unlimited | Unlimited |
-| Reporting | Basic | Advanced | Advanced |
-| Custom Fields | ❌ | ✅ | ✅ |
-| Custom Document Templates | ❌ | ✅ | ✅ |
-| Mosaic AI | ❌ | ❌ | ✅ |
-| E-Signatures | ❌ | ❌ | ✅ |
-| Support | Email | Priority | Dedicated Account Manager |
+| Feature | Professional | Enterprise |
+|---------|--------------|------------|
+| Users | Unlimited | Unlimited |
+| Claims | Unlimited | Unlimited |
+| Reporting | Advanced | Advanced |
+| Custom Fields | ✅ | ✅ |
+| Custom Document Templates | ✅ | ✅ |
+| Mosaic AI | ❌ | ✅ |
+| E-Signatures | ❌ | ✅ |
+| Support | Priority | Dedicated Account Manager |
 
 ## Getting Started
 
