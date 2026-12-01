@@ -7,7 +7,7 @@ Choose a plan, number of seats, and monthly or annual billing when you sign up. 
 
 ## Professional Plan
 
-**$36/user/month or $360/user/year - For growing firms**
+**$36/user/month, or $360/user/year - For growing firms**
 
 - **User Limit**: Unlimited users
 - **Features**:
@@ -21,7 +21,7 @@ Choose a plan, number of seats, and monthly or annual billing when you sign up. 
 
 ## Enterprise Plan
 
-**$66/user/month or $660/user/year - AI-powered features**
+**$66/user/month, or $660/user/year - AI-powered features**
 
 - **User Limit**: Unlimited users
 - **Everything in Professional, plus**:
@@ -29,31 +29,20 @@ Choose a plan, number of seats, and monthly or annual billing when you sign up. 
   - E-Signatures
   - Dedicated Account Manager
 
-## Simple Plan
-
-**$9/user/month**
-
-:::note
-The Simple plan is no longer available to new signups. Existing Simple customers can keep their plan.
-:::
-
-- **User Limit**: Up to 3 users
-- **Core Features**: Unlimited claims, basic reporting, and email support
-
 ## Plan Comparison
 
-| Feature | Simple (existing customers) | Professional | Enterprise |
-|---------|--------|--------------|------------|
-| Users | Up to 3 | Unlimited | Unlimited |
-| Claims | Unlimited | Unlimited | Unlimited |
-| Reporting | Basic | Advanced | Advanced |
-| Custom Fields | ❌ | ✅ | ✅ |
-| Custom Document Templates | ❌ | ✅ | ✅ |
-| Team Chat | ❌ | ✅ | ✅ |
-| Firm Insights | ❌ | ✅ | ✅ |
-| MosaicAI | ❌ | ❌ | ✅ |
-| E-Signatures | ❌ | ❌ | ✅ |
-| Support | Email | Priority | Dedicated Account Manager |
+| Feature | Professional | Enterprise |
+|---------|--------------|------------|
+| Users | Unlimited | Unlimited |
+| Claims | Unlimited | Unlimited |
+| Reporting | Advanced | Advanced |
+| Custom Fields | ✅ | ✅ |
+| Custom Document Templates | ✅ | ✅ |
+| Team Chat | ✅ | ✅ |
+| Firm Insights | ✅ | ✅ |
+| MosaicAI | ❌ | ✅ |
+| E-Signatures | ❌ | ✅ |
+| Support | Priority | Dedicated Account Manager |
 
 ## Getting Started
 

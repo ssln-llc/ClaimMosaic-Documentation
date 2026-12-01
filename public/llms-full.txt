@@ -123,7 +123,7 @@ Choose a plan, number of seats, and monthly or annual billing when you sign up. 
 
 ### Professional Plan
 
-**$36/user/month or $360/user/year - For growing firms**
+**$36/user/month, or $360/user/year - For growing firms**
 
 - **User Limit**: Unlimited users
 - **Features**:
@@ -137,7 +137,7 @@ Choose a plan, number of seats, and monthly or annual billing when you sign up. 
 
 ### Enterprise Plan
 
-**$66/user/month or $660/user/year - AI-powered features**
+**$66/user/month, or $660/user/year - AI-powered features**
 
 - **User Limit**: Unlimited users
 - **Everything in Professional, plus**:
@@ -145,30 +145,20 @@ Choose a plan, number of seats, and monthly or annual billing when you sign up. 
   - E-Signatures
   - Dedicated Account Manager
 
-### Simple Plan
-
-**$9/user/month**
-
-**Note**
-The Simple plan is no longer available to new signups. Existing Simple customers can keep their plan.
-
-- **User Limit**: Up to 3 users
-- **Core Features**: Unlimited claims, basic reporting, and email support
-
 ### Plan Comparison
 
-| Feature | Simple (existing customers) | Professional | Enterprise |
-|---------|--------|--------------|------------|
-| Users | Up to 3 | Unlimited | Unlimited |
-| Claims | Unlimited | Unlimited | Unlimited |
-| Reporting | Basic | Advanced | Advanced |
-| Custom Fields | ❌ | ✅ | ✅ |
-| Custom Document Templates | ❌ | ✅ | ✅ |
-| Team Chat | ❌ | ✅ | ✅ |
-| Firm Insights | ❌ | ✅ | ✅ |
-| MosaicAI | ❌ | ❌ | ✅ |
-| E-Signatures | ❌ | ❌ | ✅ |
-| Support | Email | Priority | Dedicated Account Manager |
+| Feature | Professional | Enterprise |
+|---------|--------------|------------|
+| Users | Unlimited | Unlimited |
+| Claims | Unlimited | Unlimited |
+| Reporting | Advanced | Advanced |
+| Custom Fields | ✅ | ✅ |
+| Custom Document Templates | ✅ | ✅ |
+| Team Chat | ✅ | ✅ |
+| Firm Insights | ✅ | ✅ |
+| MosaicAI | ❌ | ✅ |
+| E-Signatures | ❌ | ✅ |
+| Support | Priority | Dedicated Account Manager |
 
 ### Getting Started
 
@@ -1435,7 +1425,7 @@ For security and administrative control, only users with the **Owner** access ro
 
 #### Change Your Plan
 
-This area displays the available subscription tiers: **Simple** (existing customers only), **Professional**, and **Enterprise**.
+This area displays the available subscription tiers: **Professional** and **Enterprise**.
 
 - **Upgrade Plan:** You can upgrade to a higher tier at any time to access more advanced features.
 - **Adjust User Licenses:** Increase or decrease the number of user licenses on your plan to match your team's size. The cost per user is displayed for each tier.
@@ -1513,7 +1503,7 @@ When generating a document from a record's Files tab, Claim Mosaic merges that r
 Source: https://docs.claimmosaic.com/settings/fields/
 
 **Feature Availability**
-Field customization is available on the **Professional** and **Enterprise** tiers. The Simple tier uses default fields only.
+Field customization is available on the **Professional** and **Enterprise** tiers.
 
 The **Fields** section provides a powerful drag-and-drop interface to customize the data fields for various record types, including **Claims**, **Leads**, **Contacts**, and **Companies**. This allows you to tailor the application to your specific workflow and data requirements.
 

@@ -6,7 +6,7 @@ sidebar:
 ---
 
 :::note[Feature Availability]
-Field customization is available on the **Professional** and **Enterprise** tiers. The Simple tier uses default fields only.
+Field customization is available on the **Professional** and **Enterprise** tiers.
 :::
 
 The **Fields** section provides a powerful drag-and-drop interface to customize the data fields for various record types, including **Claims**, **Leads**, **Contacts**, and **Companies**. This allows you to tailor the application to your specific workflow and data requirements.
