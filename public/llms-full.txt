@@ -1031,30 +1031,18 @@ You can contact Claim Mosaic support through the help system within the applicat
 
 [Section titled “Tiers & Pricing”](https://docs.claimmosaic.com/getting-started/tiers-pricing/#tiers--pricing)
 
-Claim Mosaic offers three subscription tiers designed to meet the needs of public adjusting firms of all sizes. All plans include a 14-day free trial with no credit card required.
-
-## Simple Plan
-
-[Section titled “Simple Plan”](https://docs.claimmosaic.com/getting-started/tiers-pricing/#simple-plan)
-
-**$9/user/month - Perfect for small firms**
-
-- **User Limit**: Up to 3 users
-- **Core Features**:
-
-  - Unlimited Claims
-  - Basic Reporting
-  - Email Support
+Claim Mosaic offers two subscription tiers designed to meet the needs of public adjusting firms of all sizes. All plans include a 14-day free trial with no credit card required.
 
 ## Professional Plan
 
 [Section titled “Professional Plan”](https://docs.claimmosaic.com/getting-started/tiers-pricing/#professional-plan)
 
-**$36/user/month - For growing firms**
+**$36/user/month, or $360/user/year - For growing firms**
 
 - **User Limit**: Unlimited users
-- **Everything in Simple, plus**:
+- **Core Features**:
 
+  - Unlimited Claims
   - Custom Fields
   - Advanced Reporting
   - Priority Support
@@ -1064,7 +1052,7 @@ Claim Mosaic offers three subscription tiers designed to meet the needs of publi
 
 [Section titled “Enterprise Plan”](https://docs.claimmosaic.com/getting-started/tiers-pricing/#enterprise-plan)
 
-**$66/user/month - AI-powered features**
+**$66/user/month, or $660/user/year - AI-powered features**
 
 - **User Limit**: Unlimited users
 - **Everything in Professional, plus**:
@@ -1077,16 +1065,16 @@ Claim Mosaic offers three subscription tiers designed to meet the needs of publi
 
 [Section titled “Plan Comparison”](https://docs.claimmosaic.com/getting-started/tiers-pricing/#plan-comparison)
 
-| Feature | Simple | Professional | Enterprise |
-| --- | --- | --- | --- |
-| Users | Up to 3 | Unlimited | Unlimited |
-| Claims | Unlimited | Unlimited | Unlimited |
-| Reporting | Basic | Advanced | Advanced |
-| Custom Fields | ❌ | ✅ | ✅ |
-| Custom Document Templates | ❌ | ✅ | ✅ |
-| Mosaic AI | ❌ | ❌ | ✅ |
-| E-Signatures | ❌ | ❌ | ✅ |
-| Support | Email | Priority | Dedicated Account Manager |
+| Feature | Professional | Enterprise |
+| --- | --- | --- |
+| Users | Unlimited | Unlimited |
+| Claims | Unlimited | Unlimited |
+| Reporting | Advanced | Advanced |
+| Custom Fields | ✅ | ✅ |
+| Custom Document Templates | ✅ | ✅ |
+| Mosaic AI | ❌ | ✅ |
+| E-Signatures | ❌ | ✅ |
+| Support | Priority | Dedicated Account Manager |
 
 ## Getting Started
 
@@ -1625,7 +1613,7 @@ The **Billing** section is the central hub for managing your subscription and is
 
 [Section titled “Change Your Plan”](https://docs.claimmosaic.com/settings/billing/#change-your-plan)
 
-This area displays the available subscription tiers: **Simple**, **Professional**, and **Enterprise**.
+This area displays the available subscription tiers: **Professional** and **Enterprise**.
 
 - **Upgrade Plan:** You can upgrade to a higher tier at any time to access more advanced features.
 - **Adjust User Licenses:** Increase or decrease the number of user licenses on your plan to match your team’s size. The cost per user is displayed for each tier.
