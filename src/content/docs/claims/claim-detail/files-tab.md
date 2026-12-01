@@ -9,7 +9,7 @@ The **Files** tab contains the documents, images, and other files associated wit
 
 ### File and Folder Management
 
-- **Upload Files:** Upload one or more files by dragging them onto the page or clicking **Upload Files**.
+- **Upload Files:** Upload one or more files by dragging them onto the page or clicking **Upload Files**. You can also upload from the [mobile app](/mobile/mobile-app/).
 - **Create Folders:** Keep your documents organized by creating folders. Click the **New Folder** button to add a new folder to the claim.
 - **Choose a View:** Switch between **Grid** and **List** view in the Files toolbar.
 - **Sort Files:** Sort by **Name** or **Date Uploaded**, then use the direction control to switch between ascending and descending order.
