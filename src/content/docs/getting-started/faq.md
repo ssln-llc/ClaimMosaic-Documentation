@@ -65,4 +65,4 @@ No. Changes require your approval and the right permissions.
 
 ### How do I contact support?
 
-Go to **Settings → Support**, or email support@claimmosaic.com.
+Go to **Settings → Support**, or email contact@claimmosaic.com.

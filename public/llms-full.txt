@@ -97,7 +97,7 @@ No. Changes require your approval and the right permissions.
 
 #### How do I contact support?
 
-Go to **Settings → Support**, or email support@claimmosaic.com.
+Go to **Settings → Support**, or email contact@claimmosaic.com.
 
 ## Notifications
 
@@ -1389,7 +1389,7 @@ Adding activity, updating tasks, and sending messages require a connection.
 - **Can't find a claim:** Ask your administrator to confirm you're assigned to it.
 - **Uploads won't finish:** Check your connection, then select **Sync now**. Stay signed in to the account that added them.
 
-For more help, email support@claimmosaic.com with your device model, app version, and the error message.
+For more help, email contact@claimmosaic.com with your device model, app version, and the error message.
 
 ## Reports Overview
 

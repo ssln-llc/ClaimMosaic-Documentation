@@ -43,4 +43,4 @@ Adding activity, updating tasks, and sending messages require a connection.
 - **Can't find a claim:** Ask your administrator to confirm you're assigned to it.
 - **Uploads won't finish:** Check your connection, then select **Sync now**. Stay signed in to the account that added them.
 
-For more help, email support@claimmosaic.com with your device model, app version, and the error message.
+For more help, email contact@claimmosaic.com with your device model, app version, and the error message.
