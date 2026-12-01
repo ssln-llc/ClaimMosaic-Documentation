@@ -9,7 +9,7 @@ The claim's **Tasks** tab shows the **Goals & Tasks** workspace for that claim. 
 
 ### Find and Plan Work
 
-Choose **All**, **Goals**, or **Tasks** in the left panel. Search by name, select a goal to see its progress, or select a task to open its details. Use **Create goal** or **Add task** to start new work for this claim. Open a task and select **Add subtask** to break it into smaller steps.
+Choose **All**, **Goals**, or **Tasks** in the left panel. Search for work, select a goal to see its progress, or select a task to open its details. Use **Create goal** or **Add task** to start new work for this claim. Open a task and select **Add subtask** to break it into smaller steps.
 
 ### Manage a Task
 

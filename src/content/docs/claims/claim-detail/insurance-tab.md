@@ -32,7 +32,7 @@ This area links the claim to the relevant companies in your database:
 
 :::tip[AI Policy Upload (Enterprise Tier)]
 Save time on manual data entry with the AI-powered policy uploader.
-1. Click the **AI Upload** button.
+1. Click **Upload Policy**.
 2. Upload a PDF of the insurance policy document.
 The system will automatically read the document and populate the relevant fields on this tab, such as policy numbers, dates, and coverage amounts.
 :::

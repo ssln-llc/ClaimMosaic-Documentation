@@ -7,11 +7,9 @@ sidebar:
 
 When you navigate to the Claims section, you land on the **Claims List**. This page displays all the claims in the system in a paginated table, providing a high-level overview of key information at a glance.
 
-## Switch between list and board
+## Switch Between List and Board
 
-Open **Claims** from the sidebar. Use **List** or **Board** next to **Filters** to change how you review the records. Your search and applied filters carry over between the two views. Switching back to List restores the table view without clearing those criteria.
-
-Board groups the matching records by status. Open a card to review a record, or move it to another column to update its status when you have permission. See the [Claim Board guide](/mosaic-view/claim-board/) for the board controls.
+Choose **List** or **Board** next to **Filters**. Your search and filters carry over. Board groups records by status; see the [Claim Board](/mosaic-view/claim-board/) guide.
 
 ## Searching and Filtering
 

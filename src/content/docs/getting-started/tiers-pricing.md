@@ -3,15 +3,17 @@ title: Tiers & Pricing
 description: Information on tiers and pricing.
 ---
 
-Claim Mosaic offers two subscription tiers designed to meet the needs of public adjusting firms of all sizes. All plans include a 14-day free trial with no credit card required.
+Choose a plan, number of seats, and monthly or annual billing when you sign up. New accounts include a 14-day free trial with no credit card required.
 
 ## Professional Plan
 
 **$36/user/month, or $360/user/year - For growing firms**
 
 - **User Limit**: Unlimited users
-- **Core Features**:
+- **Features**:
   - Unlimited Claims
+  - [Team Chat](/messages/team-chat/)
+  - Firm Insights
   - Custom Fields
   - Advanced Reporting
   - Priority Support
@@ -23,13 +25,9 @@ Claim Mosaic offers two subscription tiers designed to meet the needs of public 
 
 - **User Limit**: Unlimited users
 - **Everything in Professional, plus**:
-  - Mosaic AI
+  - MosaicAI, including [Claim Agent](/claims/claim-detail/claim-agent/) and the [MosaicAI Brief](/dashboard/mosaicai-brief/)
   - E-Signatures
   - Dedicated Account Manager
-
-### Claim Agent
-
-[Claim Agent](/claims/claim-detail/claim-agent/) brings MosaicAI into an individual claim to help with summaries, document review, update drafts, and next steps. Access depends on account enablement and permissions; contact support to confirm availability for your team.
 
 ## Plan Comparison
 
@@ -40,16 +38,18 @@ Claim Mosaic offers two subscription tiers designed to meet the needs of public 
 | Reporting | Advanced | Advanced |
 | Custom Fields | ✅ | ✅ |
 | Custom Document Templates | ✅ | ✅ |
-| Mosaic AI | ❌ | ✅ |
+| Team Chat | ✅ | ✅ |
+| Firm Insights | ✅ | ✅ |
+| MosaicAI | ❌ | ✅ |
 | E-Signatures | ❌ | ✅ |
 | Support | Priority | Dedicated Account Manager |
 
 ## Getting Started
 
 ### Free Trial
-- **14-day free trial** for all plans
+- **14-day free trial** for Professional and Enterprise
 - No credit card required
-- Full access to all features
+- Full access to features in your selected plan
 - Cancel anytime during trial
 
 ### Plan Changes

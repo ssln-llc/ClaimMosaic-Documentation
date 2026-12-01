@@ -15,7 +15,7 @@ The **Document Templates** section lets you build reusable documents such as a L
 
 1. Click **Create Document**.
 2. Enter a required **Template Name** and choose a **Category**.
-3. Select the **Document Type** that supplies the template's data.
+3. Under **Document Type**, choose **Claim Document** or **Lead Document**. This supplies the template's data.
 4. Choose whether the template is active, generates as a PDF, or requires signatures.
 5. Click **Save Changes**.
 6. Click **Add Section** and choose the content needed in the template:

@@ -16,11 +16,7 @@ The **Weather Analysis** view helps you check historical weather activity for a 
 
 As you type, Claim Mosaic can suggest matching **Claims**, **Leads**, and **Places**. Selecting a suggestion starts the analysis for that address.
 
-### Modal and full-page views
-
-Closing and reopening the thumbnail modal keeps the current search and results during your dashboard session. The thumbnail shows the last search's candidate count and address when results are available. Adding the widget does not start an analysis automatically.
-
-Select **Full screen** to open the standalone tool, then **Dashboard** to return. Full screen starts a separate session and does not transfer the widget's search results. Older Weather Analysis bookmarks remain available.
+Select **Full screen** to open the full-page tool. It starts a new search and does not carry over the widget's results.
 
 ## Review the Results
 

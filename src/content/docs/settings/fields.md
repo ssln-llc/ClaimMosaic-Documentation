@@ -21,6 +21,8 @@ The **Fields** section provides a powerful drag-and-drop interface to customize 
     - **Available in External Portal:** (For claim fields) Choose whether this field is visible to clients in the External Portal.
 4.  **Reorder Fields:** Drag and drop existing fields to change the order in which they appear on the record page.
 
+For lead fields, use **Transfer to Claim** to choose the claim field that receives the value when a lead is converted.
+
 ### Field Types
 
 You can add the following types of custom fields:
@@ -33,4 +35,4 @@ You can add the following types of custom fields:
 
 ### Managing Dropdown Options
 
-For dropdown fields (like `Claim Status` or custom dropdowns), you can click on the field to open the **Select Option Manager**. Here, you can add, edit, or delete the available options in the list. 
+For dropdown fields (like `Claim Status` or custom dropdowns), you can click on the field to open the **Select Option Manager**. Here, you can add, edit, or delete the available options in the list.

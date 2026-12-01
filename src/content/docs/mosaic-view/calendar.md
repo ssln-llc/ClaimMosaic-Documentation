@@ -11,7 +11,7 @@ The Calendar helps you manage task due dates and goal milestones. Use **Month** 
 
 From **Dashboard → Overview**, select **Edit layout → Add widget → Calendar**, then **Save layout**. In thumbnail mode, click the Calendar thumbnail to use the full widget in a modal.
 
-Select **Expand** in the widget to open the full-page calendar. Select **Dashboard** there to return. Existing Calendar bookmarks continue to work.
+Select **Expand** in the widget to open the full-page calendar. Select **Dashboard** there to return.
 
 ### Navigating the Calendar
 

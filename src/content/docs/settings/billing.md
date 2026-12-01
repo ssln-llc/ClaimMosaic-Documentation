@@ -17,7 +17,12 @@ This area displays the available subscription tiers: **Professional** and **Ente
 
 - **Upgrade Plan:** You can upgrade to a higher tier at any time to access more advanced features.
 - **Adjust User Licenses:** Increase or decrease the number of user licenses on your plan to match your team's size. The cost per user is displayed for each tier.
+- **Billing Term:** Choose **Monthly** or **Annual**. To change from Annual to Monthly, contact support.
 - **Downgrade Plan:** Claim Mosaic does not offer plan downgrades. Lower-tier cards cannot be selected.
+
+### Invoices and Payment Methods
+
+Select **Billing Portal** to view invoices, or **Update Payment Method** to change how you pay.
 
 ### Signatures
 

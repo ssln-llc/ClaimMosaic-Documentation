@@ -23,12 +23,12 @@ This repository contains the official help documentation for ClaimMosaic users:
 | Section | Description |
 |---------|-------------|
 | **Getting Started** | Account setup, pricing tiers, and frequently asked questions |
-| **Dashboard** | User and admin dashboards, activity feeds, and quick actions |
+| **Dashboard** | Widgets, MosaicAI Brief, activity, map, calendar, and weather analysis |
 | **Claims** | Full claims workflow including claim details, files, contacts, and accounting |
 | **Leads** | Lead management, pipeline tracking, and converting leads to claims |
-| **Mosaic View guides** | Preserved guide URLs for boards, dashboard tools, and Task Board migration |
 | **Contacts & Companies** | Managing policyholders, carriers, and business contacts |
-| **Tasks** | Creating, assigning, and tracking tasks across your claims |
+| **Goals & Tasks** | Creating, assigning, and tracking tasks across your claims |
+| **Messages** | Team chat and the People Bar |
 | **Reports** | Building and customizing reports for your business needs |
 | **Settings** | System configuration, automation, billing, and user management |
 
