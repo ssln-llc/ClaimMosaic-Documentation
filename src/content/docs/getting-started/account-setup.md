@@ -16,6 +16,8 @@ Open the user menu in the top-right corner and select **Profile**. Here you can:
 
 To switch between **System**, **Light**, and **Dark**, use **Appearance** in the user menu.
 
+To work in the field, get the [mobile app](/mobile/mobile-app/).
+
 ## 2. Add Team Members
 
 1. Go to [Settings → Users](/settings/users/) to invite team members and assign roles.

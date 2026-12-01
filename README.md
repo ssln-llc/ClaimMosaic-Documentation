@@ -29,6 +29,7 @@ This repository contains the official help documentation for ClaimMosaic users:
 | **Contacts & Companies** | Managing policyholders, carriers, and business contacts |
 | **Goals & Tasks** | Creating, assigning, and tracking tasks across your claims |
 | **Messages** | Team chat and the People Bar |
+| **Mobile** | Mobile app for iPhone, iPad, and Android |
 | **Reports** | Building and customizing reports for your business needs |
 | **Settings** | System configuration, automation, billing, and user management |
 

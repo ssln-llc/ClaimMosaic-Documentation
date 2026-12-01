@@ -33,6 +33,10 @@ They can no longer log in, their license becomes available, and their history is
 
 Open **Profile** to choose which emails and desktop alerts you receive. See [Notifications](/getting-started/notifications/).
 
+### Is there a mobile app?
+
+Yes, for iPhone, iPad, and Android. See [Mobile App](/mobile/mobile-app/).
+
 ## Billing
 
 ### How do I upgrade my plan?

@@ -113,6 +113,10 @@ export default defineConfig({
               items: [{ autogenerate: { directory: 'messages' } }],
           },
           {
+              label: 'Mobile',
+              items: [{ autogenerate: { directory: 'mobile' } }],
+          },
+          {
               label: 'Reports',
               items: [{ autogenerate: { directory: 'reports' } }],
           },

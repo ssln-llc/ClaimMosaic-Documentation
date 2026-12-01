@@ -5,7 +5,7 @@ sidebar:
   order: 1
 ---
 
-Open **Goals & Tasks** from the main menu to see work across your claims and leads. You can also open the **Tasks** tab on a claim or lead to focus on work for that record.
+Open **Goals & Tasks** from the main menu to see work across your claims and leads. You can also open the **Tasks** tab on a claim or lead to focus on work for that record, or use the [mobile app](/mobile/mobile-app/) in the field.
 
 Use this workspace to:
 

@@ -5,7 +5,7 @@ sidebar:
   order: 1
 ---
 
-Use **Messages** in the main menu to chat with teammates in your organization.
+Use **Messages** in the main menu, or in the [mobile app](/mobile/mobile-app/), to chat with teammates in your organization.
 
 :::note[Feature Availability]
 Team Chat is available on the **Professional** and **Enterprise** tiers.

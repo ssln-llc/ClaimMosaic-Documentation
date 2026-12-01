@@ -41,6 +41,7 @@
 - [Tasks Overview](https://docs.claimmosaic.com/tasks/overview/): See goals and tasks from your claims and leads in one workspace.
 - [Managing Tasks](https://docs.claimmosaic.com/tasks/managing-tasks/): Create goals and tasks, track progress, and work with your team.
 - [Team Chat](https://docs.claimmosaic.com/messages/team-chat/): Message your teammates one-on-one or in groups.
+- [Mobile App](https://docs.claimmosaic.com/mobile/mobile-app/): Use Claim Mosaic in the field, upload photos offline, and check them after reconnecting.
 - [Reports Overview](https://docs.claimmosaic.com/reports/overview/): An introduction to the Reporting feature, which leverages saved filters to generate custom, exportable reports for claims, leads, and contacts.
 - [Creating and Customizing Reports](https://docs.claimmosaic.com/reports/creating-reports/): A step-by-step guide to building, customizing, and exporting reports to analyze your claims, leads, and other business data.
 - [General Settings](https://docs.claimmosaic.com/settings/general/): Configure your company's core information, including logo and contact details.
