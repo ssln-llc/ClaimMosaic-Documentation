@@ -30,7 +30,7 @@ export default defineConfig({
         './src/styles/custom.css',
       ],
       social: [
-        { icon: 'rocket', label: 'Claim Mosaic App', href: 'https://claimmosaic.com/' },
+        { icon: 'rocket', label: 'Claim Mosaic website', href: 'https://claimmosaic.com/?utm_source=docs&utm_medium=referral&utm_campaign=docs_header' },
         { icon: 'github', label: 'GitHub', href: 'https://github.com/ssln-llc/ClaimMosaic-Documentation' },
       ],
       head: [

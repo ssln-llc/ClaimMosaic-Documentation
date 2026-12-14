@@ -5,6 +5,8 @@ description: Information on tiers and pricing.
 
 Choose a plan, number of seats, and monthly or annual billing when you sign up. New accounts include a 14-day free trial with no credit card required.
 
+[Start your free trial](https://claimmosaic.com/sign-up/?utm_source=docs&utm_medium=referral&utm_campaign=docs_pricing) or [see full pricing](https://claimmosaic.com/pricing/?utm_source=docs&utm_medium=referral&utm_campaign=docs_pricing) on the Claim Mosaic website.
+
 ## Professional Plan
 
 **$36/user/month, or $360/user/year - For growing firms**
@@ -62,6 +64,7 @@ The Simple plan is no longer available to new signups. Existing Simple customers
 - No credit card required
 - Full access to features in your selected plan
 - Cancel anytime during trial
+- [Start your free trial](https://claimmosaic.com/sign-up/?utm_source=docs&utm_medium=referral&utm_campaign=docs_pricing)
 
 ### Plan Changes
 - Upgrade your tier at any time
