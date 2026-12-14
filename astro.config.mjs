@@ -10,6 +10,8 @@ import sitemap from '@astrojs/sitemap';
 export default defineConfig({
   site: 'https://docs.claimmosaic.com',
   trailingSlash: 'always',
+  // Static docs: no sessions, so the adapter does not provision a SESSION KV namespace.
+  session: false,
   integrations: [starlight({
       title: 'Claim Mosaic',
       logo: {
